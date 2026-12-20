@@ -17,7 +17,8 @@ file = open("story.txt", "r")
 count = 0
 
 for line in file:
-    if not line.startswith('T'):
+    line = line.strip()
+    if line and not line.startswith('T'):
         count += 1
 
 file.close()
