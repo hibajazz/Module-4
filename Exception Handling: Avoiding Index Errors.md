@@ -22,10 +22,8 @@ except IndexError:
 ```
 
 ## Output
-```
-You're out of list range
+<img width="1364" height="192" alt="image" src="https://github.com/user-attachments/assets/01e13771-1681-4af8-a8a8-955f2da33085" />
 
-```
 
 ## Result
 Thus, the Python program to handle an out-of-range list index error using a try-except block was successfully executed, and the output was verified.
