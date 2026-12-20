@@ -26,9 +26,10 @@ print("Number of lines not starting with 'T':", count)
 ```
 
 ## Output
-<img width="1028" height="779" alt="Screenshot 2026-12-20 204348" src="https://github.com/user-attachments/assets/1036f0c2-035c-4a70-8101-38b6eb16ad04" />
+<img width="1107" height="772" alt="{B513C71C-C487-48BA-AE02-83DCADB87CCE}" src="https://github.com/user-attachments/assets/693b2ed5-65c0-4728-be61-d796430e54ec" />
 
-<img width="837" height="168" alt="Screenshot 2026-12-20 204512" src="https://github.com/user-attachments/assets/8fe6495f-6d29-4993-8571-889696d99629" />
+<img width="827" height="201" alt="{79E7E4D3-C4C0-4924-9C3C-0A73A8DE4D41}" src="https://github.com/user-attachments/assets/fdb2efd0-4716-4715-b91f-5a163f7c8f1b" />
+
 
 
 
